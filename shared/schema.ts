@@ -76,7 +76,7 @@ export interface Experience {
   id: string;
   type: "work" | "education" | "certification";
   startDate: string;
-  endDate: string;
+  endDate?: string; // Optional for ongoing positions
   title: string; // Poste ou diplôme
   organization: string; // Entreprise ou établissement
   logo: string;
