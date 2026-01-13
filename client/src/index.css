@@ -26,9 +26,9 @@
   --popover: 0 0% 94%;
   --popover-foreground: 0 0% 9%;
   --popover-border: 0 0% 90%;
-  --primary: 210 85% 48%;
-  --primary-foreground: 210 85% 98%;
-  --secondary: 210 8% 88%;
+  --primary: 220 90% 56%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 15% 88%;
   --secondary-foreground: 210 8% 15%;
   --muted: 210 6% 90%;
   --muted-foreground: 210 6% 35%;
@@ -43,9 +43,9 @@
   --chart-3: 190 70% 35%;
   --chart-4: 180 65% 32%;
   --chart-5: 170 60% 30%;
-  --font-sans: Open Sans, sans-serif;
-  --font-serif: Georgia, serif;
-  --font-mono: Menlo, monospace;
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
   --radius: .5rem;
   --shadow-2xs: 0px 2px 0px 0px hsl(210 85% 48% / 0.00);
   --shadow-xs: 0px 2px 0px 0px hsl(210 85% 48% / 0.00);
@@ -93,26 +93,26 @@
   --opaque-button-border-intensity: 9;
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
-  --background: 0 0% 8%;
+  --background: 220 20% 6%;
   --foreground: 0 0% 95%;
-  --border: 0 0% 18%;
-  --card: 0 0% 10%;
+  --border: 220 15% 18%;
+  --card: 220 20% 9%;
   --card-foreground: 0 0% 95%;
-  --card-border: 0 0% 14%;
-  --sidebar: 0 0% 12%;
+  --card-border: 220 15% 14%;
+  --sidebar: 220 20% 8%;
   --sidebar-foreground: 0 0% 95%;
-  --sidebar-border: 0 0% 16%;
-  --sidebar-primary: 210 85% 55%;
-  --sidebar-primary-foreground: 210 85% 98%;
-  --sidebar-accent: 210 12% 18%;
-  --sidebar-accent-foreground: 210 12% 92%;
-  --sidebar-ring: 210 85% 55%;
-  --popover: 0 0% 14%;
+  --sidebar-border: 220 15% 16%;
+  --sidebar-primary: 220 90% 60%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 220 15% 18%;
+  --sidebar-accent-foreground: 220 15% 92%;
+  --sidebar-ring: 220 90% 60%;
+  --popover: 220 20% 12%;
   --popover-foreground: 0 0% 95%;
-  --popover-border: 0 0% 18%;
-  --primary: 210 85% 48%;
-  --primary-foreground: 210 85% 98%;
-  --secondary: 210 8% 20%;
+  --popover-border: 220 15% 18%;
+  --primary: 220 90% 60%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 220 15% 20%;
   --secondary-foreground: 210 8% 92%;
   --muted: 210 6% 18%;
   --muted-foreground: 210 6% 70%;
@@ -170,8 +170,17 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  ::selection {
+    background-color: hsl(var(--primary) / 0.2);
+    color: hsl(var(--foreground));
   }
 }
 
