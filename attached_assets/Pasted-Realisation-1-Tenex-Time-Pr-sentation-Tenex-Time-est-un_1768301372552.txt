@@ -1,0 +1,255 @@
+Realisation 1 : Tenex Time
+
+Présentation
+Tenex-Time est une solution SaaS de gestion intelligente des rendez-vous, commercialisée par TENEXA dans le cadre d'un partenariat avec l'éditeur Agendize. Elle permet aux organisations d'automatiser la prise de rendez-vous, de proposer des créneaux adaptés aux disponibilités des équipes et d'améliorer l'expérience des utilisateurs finaux.
+Mon rôle au sein de la cellule innovation Tenex-Lab consiste à identifier les besoins clients, configurer chaque tenant sur-mesure et accompagner les organisations dans l'appropriation de la solution.
+________________________________________
+Contexte et enjeux
+Les organisations font face à des problématiques récurrentes : tâches administratives chronophages, oublis et absences, manque de visibilité sur les plannings, difficulté à s'intégrer aux outils existants.
+L'enjeu principal était de proposer une solution capable de s'adapter à des contextes métiers très différents, tout en s'intégrant aux écosystèmes IT existants (Google Calendar, Outlook, plateformes ITSM).
+Le défi résidait dans la capacité à traduire des besoins clients parfois flous en configurations concrètes et fonctionnelles, et à accompagner des interlocuteurs aux niveaux de maturité numérique très variés.
+________________________________________
+Les étapes
+La première phase de chaque déploiement consiste à recueillir et analyser les besoins du client. J'échange avec les différentes parties prenantes pour comprendre leurs processus actuels, leurs contraintes et leurs attentes. Cette phase d'écoute est essentielle pour proposer une configuration pertinente.
+Je procède ensuite à la configuration du tenant : création des parcours utilisateurs personnalisés, paramétrage des formulaires dynamiques, définition des règles d'attribution des rendez-vous, gestion des droits utilisateurs et mise en place des rappels automatiques (SMS/email).
+L'intégration aux outils existants constitue une étape clé. Je configure les connexions via API avec les calendriers professionnels, les plateformes ITSM ou d'autres systèmes tiers. Je mets en place les webhooks pour synchroniser les événements en temps réel avec l'environnement du client.
+Enfin, j'assure l'accompagnement post-déploiement : formation des utilisateurs, support aux premières utilisations, ajustements de configuration selon les retours terrain et suivi de l'adoption.
+________________________________________
+Les acteurs
+J'ai collaboré étroitement avec mon maître d'apprentissage, Directeur avant-vente et innovations, qui m'a guidé dans la méthodologie et les orientations stratégiques. Nos échanges réguliers m'ont permis de structurer mon approche et de gagner en autonomie.
+J'ai été en contact direct avec des clients aux profils très diversifiés : acteurs publics (AFD, Santé Publique France, Métropole de Perpignan), entreprises privées (M6, Generali, Unibail Rodamco Westfield), institutions académiques et organismes de santé. Chaque contexte a nécessité une adaptation de mon discours et de ma compréhension des enjeux.
+En interne, je fais le lien entre les équipes commerciales et techniques pour garantir la cohérence entre les promesses faites aux clients et les configurations livrées.
+________________________________________
+Les résultats
+Pour moi
+Ce projet m'a permis de développer une expertise complète sur le cycle de vie d'une solution SaaS côté client : de l'analyse du besoin à l'accompagnement post-production. J'ai renforcé ma capacité d'écoute active, ma pédagogie et ma rigueur dans la formalisation des besoins.
+J'ai acquis une maîtrise approfondie de la plateforme Agendize et de ses possibilités de personnalisation. J'ai également consolidé mes compétences en intégration d'API et en gestion de webhooks pour répondre aux exigences d'interopérabilité des clients.
+Pour l'entreprise
+Tenex-Time a été déployée auprès de clients majeurs dans des secteurs variés. La solution réduit les tâches administratives répétitives, diminue les absences grâce aux rappels automatiques et optimise la répartition des rendez-vous selon la charge réelle des équipes.
+Les tableaux de bord offrent aux responsables une visibilité précieuse pour piloter leur activité et ajuster leurs stratégies.
+________________________________________
+Les lendemains du projet
+Aujourd'hui, Tenex-Time est une solution opérationnelle déployée chez plusieurs clients. Mon rôle évolue vers un accompagnement de plus en plus autonome des nouveaux déploiements.
+À court terme, l'objectif est d'enrichir les configurations avec de nouveaux cas d'usage et d'affiner les parcours selon les retours terrain.
+À moyen terme, la montée en puissance de la solution pourrait ouvrir des perspectives de commercialisation élargie, avec une approche modulaire adaptée à chaque secteur d'activité.
+________________________________________
+Mon regard critique
+Ce projet m'a révélé l'importance de la phase d'analyse du besoin. Un client exprime rarement son besoin de manière structurée : c'est à moi de poser les bonnes questions, de reformuler, de proposer des solutions concrètes.
+J'ai appris à m'adapter à des interlocuteurs très différents, du directeur IT au responsable métier, en ajustant mon niveau de discours technique. Cette capacité de vulgarisation est devenue un atout majeur.
+Avec du recul, je mesure à quel point la réussite d'un déploiement ne repose pas uniquement sur la qualité de l'outil, mais sur l'accompagnement et l'appropriation par les utilisateurs. Un bon paramétrage ne suffit pas : c'est la relation de confiance avec le client qui fait la différence.
+________________________________________
+Compétences associées
+•	Relation client
+•	Gestion de projet
+•	Veille technologique
+•	Créativité / Innovation
+•	Autonomie
+
+REALISATION 2 : TENEX-PLACE — Plateforme intelligente de réservation d'espaces et d'équipements
+________________________________________
+Présentation
+Tenex-Place est une plateforme SaaS multi-tenant dédiée à la gestion et à la réservation d'espaces et d'équipements physiques au sein des entreprises. Elle permet aux organisations de modéliser leurs bureaux, salles, zones, matériels et véhicules dans une interface unifiée, puis de mettre ces ressources à disposition des collaborateurs via un système de réservation intelligent.
+Sur ce projet, j'interviens en tant que chef de projet : de la conception initiale à la coordination du développement, en passant par la rédaction de l'état de l'art et la définition de la vision produit.
+________________________________________
+Contexte et enjeux
+Depuis l'adoption massive du travail hybride, les entreprises recherchent des solutions pour optimiser l'utilisation de leurs espaces et améliorer l'expérience collaborateur. Le marché du desk booking connaît une croissance rapide, passant de 153 millions USD en 2024 à une projection de 286 millions USD d'ici 2032.
+L'enjeu pour TENEXA était de concevoir une solution moderne capable de répondre à ces nouveaux usages : flex office, hot desking, réservation de salles et d'équipements, tout en s'intégrant aux écosystèmes IT existants (SSO, calendriers, outils collaboratifs).
+Les défis identifiés portaient sur la modélisation flexible des espaces (structures hiérarchiques complexes), la gestion de règles de réservation modulaires, l'intégration de technologies IoT (QR, RFID, capteurs) et la capacité à fournir des analytics avancés pour piloter l'occupation.
+________________________________________
+Les étapes
+La première phase a consisté à réaliser un état de l'art complet du marché. J'ai analysé les solutions existantes (Kisi, Envoy, Robin, Skedda, YAROOMS), identifié les fonctionnalités standards et les innovations émergentes : intégration IA/IoT, digital twins, prédiction par machine learning, capteurs de présence anonymisés. Ce travail a permis de positionner Tenex-Place et de définir ses axes différenciants.
+J'ai ensuite rédigé le document de vision produit et d'architecture fonctionnelle : philosophie du produit, objectifs utilisateurs et administrateurs, modèle multi-tenant, structure hiérarchique des espaces, système de règles hybrides, workflows de permissions, intégrations SSO/SCIM, et roadmap des évolutions.
+En parallèle, j'ai travaillé sur la conception de l'éditeur de cartes 2D interactif, permettant aux administrateurs de modéliser leurs espaces de manière intuitive : création de zones, positionnement des réservables, import de plans existants.
+La phase de coordination du développement a impliqué le pilotage d'une équipe de développeurs : définition des sprints, priorisation des fonctionnalités, revues de code, arbitrages techniques. J'ai également participé directement au développement sur certains modules.
+________________________________________
+Les acteurs
+J'ai collaboré étroitement avec mon tuteur, Directeur avant-vente et innovations, pour valider les orientations stratégiques et le positionnement produit.
+J'ai coordonné une équipe de développeurs internes et externes, en assurant la répartition des tâches, le suivi de l'avancement et la cohérence technique globale. Cette expérience de management d'équipe technique a été particulièrement formatrice.
+Les échanges avec les équipes commerciales ont permis d'affiner les fonctionnalités en fonction des retours terrain et des attentes clients identifiées.
+________________________________________
+Les résultats
+Pour moi
+Ce projet m'a permis de prendre une posture de chef de projet technique pour la première fois sur un produit complet. J'ai développé des compétences en cadrage produit, en rédaction de documentation fonctionnelle et en pilotage d'équipe.
+La réalisation de l'état de l'art a renforcé ma capacité de veille technologique et d'analyse concurrentielle. J'ai appris à synthétiser des informations complexes pour en extraire des recommandations actionnables.
+La double casquette conception/développement m'a donné une vision complète du cycle de vie d'un produit SaaS, de l'idée initiale à l'implémentation technique.
+Pour l'entreprise
+Tenex-Place positionne TENEXA sur le marché en forte croissance du smart office et du flex working. La plateforme répond aux besoins des entreprises modernes : modélisation flexible des espaces, réservation intelligente, intégration aux systèmes internes, et analytics avancés.
+Le document de vision produit constitue une base solide pour les phases de développement et de commercialisation, alignant les équipes techniques et commerciales sur une roadmap claire.
+________________________________________
+Les lendemains du projet
+Aujourd'hui, Tenex-Place est en phase de développement actif. Les fondations techniques et fonctionnelles sont posées, et les premiers modules sont en cours d'implémentation.
+À court terme, l'objectif est de livrer un MVP fonctionnel incluant la gestion des espaces, la réservation de base et l'éditeur de cartes 2D.
+À moyen terme, la roadmap prévoit l'intégration de fonctionnalités avancées : check-in par QR/RFID, détection automatique des no-shows, suggestions intelligentes basées sur l'IA, intégration des capteurs IoT et synchronisation bidirectionnelle avec les calendriers.
+________________________________________
+Mon regard critique
+Ce projet a été une expérience fondatrice dans mon parcours vers un rôle de chef de projet technique. Piloter un produit de A à Z, de l'analyse de marché à la coordination du développement, m'a donné une compréhension globale des enjeux d'un projet logiciel.
+La phase d'état de l'art s'est révélée essentielle : elle a permis d'éviter de réinventer la roue et de se positionner intelligemment face à la concurrence. J'ai compris l'importance de cette étape, souvent négligée, pour construire un produit pertinent.
+Le principal défi a été de concilier la vision long terme avec les contraintes de développement à court terme. Prioriser les fonctionnalités, arbitrer entre le "nice to have" et l'essentiel, communiquer une vision claire à l'équipe : autant de compétences que j'ai dû développer rapidement.
+Avec du recul, je mesure l'importance d'une documentation produit solide. Elle aligne les équipes, facilite l'onboarding de nouveaux développeurs et sert de référence tout au long du projet.
+________________________________________
+Compétences associées
+•	Gestion de projet
+•	Veille technologique
+•	Créativité / Innovation
+•	React
+•	JavaScript
+
+Realisation 3 : TENEX-eXISTE — Plateforme de leasing et vente de matériel informatique
+________________________________________
+Présentation
+TENEX-eXiste est une plateforme e-commerce B2B permettant aux entreprises de louer ou d'acheter du matériel informatique (PC, accessoires, équipements) en leasing ou au comptant. Elle digitalise l'ensemble du parcours client : choix des produits, configuration des bundles, ajout de services associés, options de paiement flexibles et suivi des commandes.
+Sur ce projet, j'interviens sur la conception fonctionnelle et le développement, avec un focus particulier sur le module de paiement, l'intégration CRM et le développement front-end.
+________________________________________
+Contexte et enjeux
+TENEXA souhaitait lancer une nouvelle offre commerciale permettant aux entreprises d'accéder facilement à du matériel informatique, neuf ou reconditionné, avec des options de financement adaptées à leurs contraintes budgétaires : achat comptant, leasing avec services intégrés, ou paiement fractionné.
+L'enjeu était de créer une plateforme fluide et intuitive, capable de gérer la complexité des offres (bundles produits + services), les différents profils utilisateurs (prospects, clients, commerciaux, administrateurs) et les multiples modes de paiement (comptant, leasing, Klarna).
+Les défis techniques portaient sur l'intégration d'un système de paiement multi-options, la connexion au CRM interne pour synchroniser les données clients et commandes, et la création d'une expérience utilisateur claire malgré la richesse fonctionnelle.
+________________________________________
+Les étapes
+La première phase a consisté à participer aux ateliers de conception fonctionnelle pour définir le workflow client : parcours prospect vers client, structure des offres (Essentiel / Pro / Premium), gestion des bundles produits + accessoires + services, et logique de calcul des tarifs leasing.
+J'ai ensuite travaillé sur le développement front-end en React : interface de sélection des produits, configurateur de bundles, affichage dynamique des prix selon les options choisies, et tableaux de bord client et administrateur.
+Le module de paiement a représenté un chantier majeur. J'ai implémenté les différentes options : paiement comptant, leasing avec calcul automatique des mensualités, et intégration de Klarna pour le paiement fractionné. Chaque mode de paiement impliquait des règles métier spécifiques et une gestion rigoureuse des états de commande.
+Enfin, j'ai développé l'intégration CRM pour assurer la synchronisation des données : création automatique des fiches clients, suivi des commandes, remontée des informations vers les équipes commerciales et administratives. Cette connexion garantit une vision unifiée du parcours client entre la plateforme et les outils internes.
+________________________________________
+Les acteurs
+J'ai collaboré avec mon tuteur, Directeur avant-vente et innovations, pour valider les orientations fonctionnelles et les priorités de développement.
+Les réunions de cadrage ont impliqué plusieurs membres de l'équipe innovation, permettant de confronter les idées et d'affiner les spécifications. Ces échanges réguliers ont été essentiels pour aligner la vision produit avec les contraintes techniques.
+J'ai également travaillé en lien avec les équipes commerciales pour comprendre les besoins terrain : workflow de validation des commandes, gestion des garanties, suivi des contrats de leasing.
+________________________________________
+Les résultats
+Pour moi
+Ce projet m'a permis de monter en compétences sur des problématiques e-commerce complexes : gestion multi-paiement, calculs de leasing, intégration de solutions tierces (Klarna), et synchronisation CRM.
+Le développement du module de paiement a été particulièrement formateur : gérer les différents cas d'usage, les états de transaction, les règles métier spécifiques à chaque mode de financement. C'est un domaine où la rigueur est indispensable.
+L'intégration CRM m'a donné une vision plus large de l'écosystème IT d'une entreprise et de l'importance d'avoir des données synchronisées entre les différents outils.
+Pour l'entreprise
+TENEX-eXiste représente une nouvelle offre commerciale stratégique pour TENEXA, positionnant l'entreprise sur le marché du leasing informatique B2B. La plateforme permet de digitaliser et d'automatiser un processus de vente complexe, réduisant les frictions pour les clients et les équipes internes.
+L'intégration CRM offre aux commerciaux une visibilité en temps réel sur les prospects et commandes, améliorant le suivi et la réactivité.
+________________________________________
+Les lendemains du projet
+Aujourd'hui, TENEX-eXiste est en cours de développement avec les fonctionnalités core opérationnelles : catalogue produits, configurateur de bundles, module de paiement et connexion CRM.
+À court terme, l'objectif est de finaliser l'espace client (suivi des commandes, gestion des contrats, signature électronique) et le tableau de bord administrateur pour le pilotage des ventes.
+À moyen terme, la roadmap prévoit l'intégration de services additionnels (support Desk, Field Services, gouvernance IT), l'ouverture d'un portail partenaires pour la mise à jour des catalogues produits, et l'enrichissement des analytics pour piloter la performance commerciale.
+________________________________________
+Mon regard critique
+Ce projet m'a confronté à la complexité d'une plateforme e-commerce B2B, bien différente d'un site grand public. Les règles métier sont nombreuses, les cas d'usage variés, et chaque décision de conception a des implications sur l'expérience utilisateur et les processus internes.
+Le module de paiement a été le plus challengeant : intégrer plusieurs options (comptant, leasing, Klarna) tout en maintenant une interface claire pour l'utilisateur. J'ai appris l'importance de bien cadrer les spécifications avant de coder, car les modifications en cours de route sont coûteuses sur ce type de fonctionnalité.
+L'intégration CRM m'a montré l'importance de penser "écosystème" dès le départ. Une plateforme isolée perd beaucoup de valeur ; c'est la connexion avec les outils existants qui la rend vraiment utile pour les équipes.
+Avec du recul, je suis fier d'avoir contribué à une nouvelle offre commerciale de A à Z, de la conception aux premières lignes de code. C'est exactement le type de projet qui me motive : créer de la valeur business avec de la technologie.
+________________________________________
+Compétences associées
+•	React
+•	JavaScript
+•	Gestion de projet
+•	Créativité / Innovation
+•	Relation client
+
+
+
+Realisation 4 : TENEX-WORKFORCE — Plateforme de mise en relation entreprises-techniciens
+________________________________________
+Présentation
+Tenex-Workforce est une plateforme numérique de mise en relation entre entreprises et techniciens qualifiés pour des missions ponctuelles ou de longue durée dans le domaine de l'infogérance et des services techniques. Inspirée de modèles comme Field Nation ou WorkMarket, elle permet aux entreprises de publier des offres, gérer leurs missions et suivre les candidatures, tandis que les techniciens disposent d'un espace personnel pour compléter leur profil, postuler et suivre leurs interventions.
+Sur ce projet, j'interviens en tant que Scrum Master et coordinateur de l'équipe de développement, assurant le pilotage agile et la cohérence technique globale.
+________________________________________
+Contexte et enjeux
+TENEXA avait besoin d'une solution pour gérer efficacement la mise en relation avec des techniciens externes dans le cadre de ses missions d'infogérance. Le processus existant, manuel et chronophage, ne permettait pas de passer à l'échelle.
+L'enjeu était de créer une plateforme complète intégrant : la gestion des profils techniciens, la publication d'offres de missions, un système de matching intelligent, le suivi des interventions et la gestion des paiements. Le tout devait être accessible via web et mobile pour répondre aux usages terrain des techniciens.
+Les défis techniques portaient sur la conception d'une architecture évolutive (avec une migration prévue vers les microservices), l'intégration d'un algorithme de matching performant, et la connexion avec des outils tiers comme Tool4Staffing pour le recrutement.
+________________________________________
+Les étapes
+La première phase a consisté à définir l'architecture technique de la plateforme. Nous avons opté pour une architecture monolithique dans un premier temps (Node.js, React, PostgreSQL sur AWS RDS, stockage S3), avec une roadmap de migration vers une architecture microservices pour supporter la montée en charge.
+J'ai ensuite mis en place le cadre agile pour l'équipe de développement : définition des sprints, animation des cérémonies Scrum (daily, planning, rétrospective), gestion du backlog produit et suivi de la vélocité. Mon rôle de Scrum Master impliquait également de lever les blocages et de faciliter la communication entre les membres de l'équipe.
+En parallèle, j'ai coordonné le développement des modules clés :
+•	Espace Entreprise : publication d'offres, gestion des missions, suivi des candidatures
+•	Espace Technicien : création de profil, upload de documents (CV, diplômes, certifications), postulation aux missions
+•	Application mobile React Native : accès terrain pour les techniciens
+•	Matching algorithmique (Python) : mise en correspondance automatique entre les offres et les profils techniciens
+•	Intégration Tool4Staffing : synchronisation des profils pour le recrutement
+•	Module de paiement Stripe : gestion automatique des paiements après validation des missions
+La phase actuelle concerne la préparation de la migration microservices : découpage en services indépendants (Users, Jobs, Companies, Candidatures, Paiements, Notifications, Matching), mise en place d'un Event Bus (Kafka/SQS) et d'une couche BFF (Backend For Frontend) pour le web et le mobile.
+________________________________________
+Les acteurs
+J'ai travaillé en étroite collaboration avec mon tuteur, Directeur avant-vente et innovations, pour définir les priorités produit et valider les orientations stratégiques.
+J'ai coordonné une équipe de développeurs aux profils variés : développeurs front React, développeurs back Node.js, développeur Python pour l'algorithme de matching, et développeur mobile React Native. Mon rôle était d'assurer la cohérence des développements et de maintenir un rythme de livraison soutenu.
+Les échanges réguliers avec les équipes opérationnelles de TENEXA ont permis d'affiner les fonctionnalités en fonction des retours terrain et des besoins réels de gestion des missions.
+________________________________________
+Les résultats
+Pour moi
+Ce projet m'a permis de prendre pleinement le rôle de Scrum Master sur un projet d'envergure. Animer une équipe, gérer un backlog, arbitrer les priorités, lever les blocages : autant de compétences que j'ai pu développer et consolider.
+La dimension technique du projet m'a également fait progresser sur les architectures logicielles : comprendre les avantages et limites d'un monolithe, anticiper une migration microservices, concevoir des systèmes événementiels. Cette vision d'ensemble est précieuse pour mon évolution vers des rôles de chef de projet technique.
+Pour l'entreprise
+Tenex-Workforce est aujourd'hui utilisé en interne par TENEXA pour gérer ses propres missions d'infogérance. La plateforme a permis de fluidifier le processus de mise en relation avec les techniciens, de centraliser les profils et documents, et d'automatiser le suivi des interventions et des paiements.
+L'architecture conçue pour la scalabilité positionne la solution pour une commercialisation future auprès d'autres entreprises du secteur.
+________________________________________
+Les lendemains du projet
+Aujourd'hui, Tenex-Workforce est opérationnel en interne avec l'architecture monolithique. Les fonctionnalités core sont en production : gestion des profils, publication de missions, matching, suivi des interventions.
+À court terme, l'objectif est de finaliser la migration vers l'architecture microservices pour améliorer la scalabilité, la résilience et la maintenabilité de la plateforme.
+À moyen terme, la commercialisation de la solution est prévue. Tenex-Workforce a vocation à devenir un produit à part entière, proposé aux entreprises du secteur de l'infogérance et des services techniques.
+________________________________________
+Mon regard critique
+Ce projet a été une expérience très complète, combinant pilotage agile, coordination d'équipe et vision technique. Le rôle de Scrum Master m'a appris l'importance de la communication et de la facilitation : une équipe performante, c'est d'abord une équipe qui communique bien.
+La conception de l'architecture a été un exercice formateur. Partir sur un monolithe pour aller vite, tout en anticipant la migration microservices, demande de faire des choix pragmatiques sans sacrifier la qualité. J'ai appris à documenter les décisions techniques et à préparer le terrain pour les évolutions futures.
+Le principal défi a été de maintenir la cohérence entre les différents modules développés en parallèle par plusieurs développeurs. Les rituels Scrum et une documentation technique claire ont été essentiels pour y parvenir.
+Avec du recul, je suis fier d'avoir contribué à une plateforme qui est aujourd'hui utilisée au quotidien par les équipes TENEXA, et qui a le potentiel de devenir un produit commercial à part entière.
+________________________________________
+Compétences associées
+•	Gestion de projet
+•	Autonomie
+•	Créativité / Innovation
+•	JavaScript
+•	React
+
+
+Realisation 5 : TENEX-EYES — Plateforme de support technique à distance par visioconférence
+________________________________________
+Présentation
+Tenex-Eyes est une plateforme de communication sécurisée conçue pour faciliter le support technique à distance. Elle permet aux utilisateurs de se connecter en quelques clics à une salle de visioconférence pour échanger avec un technicien, partager leur écran ou leur caméra, et résoudre leurs problèmes en temps réel.
+L'accès est simplifié grâce à des QR codes positionnés sur les équipements (imprimantes, salles de réunion), intégrant automatiquement le contexte de l'intervention. Accessible depuis un navigateur sans installation, la solution offre une expérience fluide et intuitive.
+Je suis le créateur de ce projet : de l'idée initiale au développement de la V0, en passant par le déploiement chez le premier client et la formation des utilisateurs.
+________________________________________
+Contexte et enjeux
+Le support technique traditionnel (téléphone, email, ticketing) présente des limites : difficulté à comprendre le problème sans le voir, échanges longs et frustrants, résolution parfois impossible à distance. TENEXA avait besoin d'une solution permettant aux techniciens de voir directement ce que voit l'utilisateur.
+L'enjeu était de créer un outil simple d'accès, ne nécessitant aucune installation côté utilisateur, et capable de s'intégrer dans le contexte physique des équipements via des QR codes. Le technicien devait pouvoir identifier immédiatement l'équipement concerné et guider l'utilisateur visuellement.
+Les défis techniques portaient sur l'intégration d'une solution de visioconférence robuste (VDO.Ninja), la gestion des rooms en temps réel, la compatibilité multi-devices (desktop, tablette, mobile) et la création d'une expérience utilisateur sans friction.
+________________________________________
+Les étapes
+La première phase a été la conception de la solution. J'ai imaginé le concept : des QR codes contextuels permettant une connexion instantanée à une room de visioconférence, avec identification automatique de l'équipement concerné. J'ai défini l'architecture fonctionnelle et les parcours utilisateurs.
+J'ai ensuite développé la V0 complète en solo :
+•	Landing page : interface épurée avec barre de navigation, texte animé d'accroche et bouton de connexion
+•	Système de connexion : formulaire sécurisé avec validation côté client, gestion des erreurs et redirection vers les rooms
+•	Intégration VDO.Ninja : partage d'écran, activation caméra, sélection des périphériques audio/vidéo, chat textuel, transfert de fichiers
+•	Gestion des rooms : 10 salles virtuelles avec indicateur de disponibilité (vert/rouge), système de QR codes contextuels
+Le déploiement chez le premier client (HEC) a constitué une étape majeure. J'ai participé à l'installation des QR codes sur les équipements (imprimantes, salles de réunion), à la configuration des rooms et à la formation des équipes IT Support et des utilisateurs finaux.
+Lors de mon changement de projet, j'ai assuré l'accompagnement de la transition V0 → V1 : passation du code à un nouveau développeur, documentation technique, support à la montée en compétences et suivi des premières évolutions.
+________________________________________
+Les acteurs
+J'ai conçu et développé la V0 en totale autonomie, de l'idée initiale jusqu'au produit fonctionnel.
+Le déploiement chez HEC m'a mis en contact direct avec le client : compréhension de leur environnement technique, adaptation de la solution à leurs besoins spécifiques, formation des équipes IT Support et des utilisateurs finaux.
+La passation au nouveau développeur a nécessité un travail de documentation et d'accompagnement pour assurer la continuité du projet.
+________________________________________
+Les résultats
+Pour moi
+Ce projet représente une fierté particulière : c'est une idée que j'ai portée de bout en bout, de la conception initiale au déploiement client. Cette expérience m'a montré que je suis capable de créer un produit complet et de le mener jusqu'à une utilisation réelle.
+Le développement solo de la V0 m'a fait progresser en autonomie et en prise de décision technique. J'ai dû faire des choix d'architecture, résoudre des problèmes sans aide extérieure et livrer un produit fonctionnel.
+La formation client m'a permis de développer mes compétences en pédagogie et en vulgarisation technique, des qualités essentielles pour accompagner l'adoption d'une solution.
+Pour l'entreprise
+Tenex-Eyes est aujourd'hui déployé et utilisé chez HEC pour le support technique à distance. Les QR codes sur les imprimantes et salles de réunion permettent aux utilisateurs de contacter l'IT Support en un scan, avec contexte automatique de l'équipement.
+La solution améliore significativement l'efficacité du support : le technicien voit directement le problème, peut guider l'utilisateur visuellement et résoudre les incidents plus rapidement qu'avec un simple appel téléphonique.
+________________________________________
+Les lendemains du projet
+Aujourd'hui, Tenex-Eyes est en production chez HEC et continue d'évoluer sous la responsabilité d'un nouveau développeur. La V1 apporte des améliorations basées sur les retours terrain.
+À court terme, l'objectif est de stabiliser la solution et d'enrichir les fonctionnalités selon les besoins remontés par le client.
+À moyen terme, Tenex-Eyes a vocation à être déployé chez d'autres clients TENEXA, capitalisant sur le succès du pilote HEC. Le concept de QR codes contextuels peut s'adapter à de nombreux environnements : entreprises, établissements d'enseignement, sites industriels.
+________________________________________
+Mon regard critique
+Ce projet a été une expérience fondatrice. Partir d'une idée, la concevoir, la développer seul, la déployer chez un client et former les utilisateurs : c'est le cycle complet d'un produit, vécu de l'intérieur.
+J'ai appris l'importance de la simplicité. Pour qu'un outil soit adopté, il doit être accessible sans formation préalable. Le choix du QR code comme point d'entrée répond à cet impératif : scanner et c'est parti.
+La passation à un autre développeur m'a montré l'importance de la documentation et de la qualité du code. Un projet ne s'arrête pas quand on le quitte : il doit pouvoir vivre sans son créateur. C'est une leçon d'humilité et de professionnalisme.
+Avec du recul, je suis fier d'avoir créé un outil qui est réellement utilisé au quotidien pour résoudre des problèmes concrets. C'est exactement ce qui me motive dans ce métier : créer de la valeur tangible.
+________________________________________
+Compétences associées
+•	JavaScript
+•	React
+•	Autonomie
+•	Relation client
+•	Créativité / Innovation
