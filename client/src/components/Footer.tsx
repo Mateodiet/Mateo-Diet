@@ -20,9 +20,6 @@ export function Footer({ profile }: FooterProps) {
             <p className="text-sm text-muted-foreground">
               © {new Date().getFullYear()} {profile?.firstName} {profile?.lastName}. Tous droits réservés.
             </p>
-            <p className="text-xs text-muted-foreground">
-              Portfolio réalisé dans le cadre de ma formation Expert en Ingénierie Logicielle
-            </p>
           </div>
 
           <div className="flex items-center gap-4">
