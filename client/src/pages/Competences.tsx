@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { CompetenceRadar } from "@/components/CompetenceRadar";
+import { SEO } from "@/components/SEO";
 import type { Competence } from "@shared/schema";
 
 interface CompetencesProps {
@@ -70,6 +71,10 @@ export function Competences({ competences, isLoading }: CompetencesProps) {
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-competences">
+      <SEO 
+        title="Compétences"
+        description="Découvrez mes 10 compétences : JavaScript, React, Node.js, Docker, Gestion de projet, Relation client et plus. Compétences techniques et humaines développées chez TENEXA."
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">

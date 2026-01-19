@@ -5,6 +5,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { TypewriterText } from "@/components/TypewriterText";
+import { SEO } from "@/components/SEO";
 import type { PortfolioData } from "@shared/schema";
 
 interface HomeProps {
@@ -31,6 +32,10 @@ export function Home({ data, isLoading }: HomeProps) {
 
   return (
     <div className="min-h-screen" data-testid="page-home">
+      <SEO 
+        title="Accueil"
+        description="Portfolio de Mateo DIET, développeur fullstack chez TENEXA. Découvrez mes compétences en JavaScript, React, Node.js et mes réalisations innovantes."
+      />
       <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-chart-2/5" />
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent" />

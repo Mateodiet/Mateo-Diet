@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
+import { SEO } from "@/components/SEO";
 import type { Realisation, Competence } from "@shared/schema";
 
 interface RealisationDetailProps {
@@ -95,6 +96,10 @@ export function RealisationDetail({ realisations, competences, isLoading }: Real
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-realisation-detail">
+      <SEO 
+        title={realisation.name}
+        description={realisation.shortDescription}
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <Link href="/realisations">

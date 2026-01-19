@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { SEO } from "@/components/SEO";
 import type { Realisation } from "@shared/schema";
 
 interface RealisationsProps {
@@ -21,6 +22,10 @@ export function Realisations({ realisations, isLoading }: RealisationsProps) {
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-realisations">
+      <SEO 
+        title="Réalisations"
+        description="Mes 5 projets TENEXA : Tenex-Time (gestion RDV), Tenex-Place (réservation espaces), Tenex-eXiste (leasing IT), Tenex-Workforce (mise en relation), Tenex-Eyes (support à distance)."
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">

@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 import { Separator } from "@/components/ui/separator";
+import { SEO } from "@/components/SEO";
 import type { PortfolioData } from "@shared/schema";
 
 interface PresentationProps {
@@ -60,6 +61,10 @@ export function Presentation({ data, isLoading }: PresentationProps) {
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-presentation">
+      <SEO 
+        title="À propos"
+        description="Découvrez le profil de Mateo DIET : mes valeurs (écoute, transparence, entraide), mon projet professionnel vers le management technique, et mes qualités humaines."
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <Avatar className="h-24 w-24 mx-auto mb-6 border-4 border-primary/20">

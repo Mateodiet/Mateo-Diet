@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Timeline } from "@/components/Timeline";
+import { SEO } from "@/components/SEO";
 import type { Experience } from "@shared/schema";
 
 interface ParcoursProps {
@@ -20,6 +21,10 @@ export function Parcours({ experiences, isLoading }: ParcoursProps) {
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-parcours">
+      <SEO 
+        title="Parcours"
+        description="Mon parcours professionnel et académique : CDI chez TENEXA, alternance iSCOD, bootcamp Le Wagon, formation en ingénierie logicielle."
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">

@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowUp, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import type { Profile } from "@shared/schema";
 
@@ -26,18 +26,6 @@ export function Footer({ profile }: FooterProps) {
           </div>
 
           <div className="flex items-center gap-4">
-            {profile?.github && (
-              <a
-                href={profile.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-testid="link-footer-github"
-              >
-                <Button variant="ghost" size="icon">
-                  <Github className="h-5 w-5" />
-                </Button>
-              </a>
-            )}
             {profile?.linkedin && (
               <a
                 href={profile.linkedin}

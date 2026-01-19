@@ -23,10 +23,10 @@ const sampleProfile: Profile = {
   lastName: "DIET",
   title: "Expert en Ingénierie Logicielle",
   photo: "",
-  email: "contact@example.com",
-  phone: "+33 6 00 00 00 00",
-  linkedin: "https://linkedin.com/in/votre-profil",
-  github: "https://github.com/votre-profil",
+  email: "mat.diet@orange.fr",
+  phone: "06 51 72 96 19",
+  linkedin: "https://www.linkedin.com/in/mateo-diet/",
+  github: "",
 };
 
 const samplePresentation: Presentation = {

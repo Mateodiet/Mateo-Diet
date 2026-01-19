@@ -1,11 +1,12 @@
 import { useState } from "react";
-import { Mail, Phone, Linkedin, Github, MapPin, Send, CheckCircle } from "lucide-react";
+import { Mail, Phone, Linkedin, Send, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
+import { SEO } from "@/components/SEO";
 import type { Profile } from "@shared/schema";
 
 interface ContactProps {
@@ -41,6 +42,10 @@ export function Contact({ profile, isLoading }: ContactProps) {
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-contact">
+      <SEO 
+        title="Contact"
+        description="Contactez Mateo DIET, développeur fullstack. Email, téléphone et LinkedIn disponibles pour discuter de projets ou opportunités."
+      />
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
@@ -114,25 +119,6 @@ export function Contact({ profile, isLoading }: ContactProps) {
                   </a>
                 )}
 
-                {profile?.github && (
-                  <a
-                    href={profile.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-3 rounded-lg hover-elevate transition-all group"
-                    data-testid="link-github"
-                  >
-                    <div className="w-10 h-10 bg-foreground/10 rounded-lg flex items-center justify-center shrink-0 group-hover:bg-foreground/20 transition-colors">
-                      <Github className="h-5 w-5 text-foreground" />
-                    </div>
-                    <div>
-                      <p className="text-sm text-muted-foreground">GitHub</p>
-                      <p className="font-medium text-foreground">
-                        Voir mes projets
-                      </p>
-                    </div>
-                  </a>
-                )}
               </div>
             </Card>
 
@@ -141,14 +127,13 @@ export function Contact({ profile, isLoading }: ContactProps) {
                 Disponibilité
               </h2>
               <div className="flex items-center gap-3">
-                <Badge className="bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20">
-                  <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse" />
-                  Ouvert aux opportunités
+                <Badge className="bg-primary/10 text-primary border-primary/20">
+                  En poste chez TENEXA
                 </Badge>
               </div>
               <p className="text-sm text-muted-foreground mt-4">
-                Je suis actuellement à la recherche de nouvelles opportunités professionnelles.
-                N'hésitez pas à me contacter pour discuter de vos projets.
+                Actuellement développeur fullstack au sein de la cellule innovation Tenex-Lab.
+                N'hésitez pas à me contacter pour discuter de projets ou d'opportunités.
               </p>
             </Card>
           </div>

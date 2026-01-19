@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
+import { SEO } from "@/components/SEO";
 import type { Competence, Realisation } from "@shared/schema";
 
 interface CompetenceDetailProps {
@@ -77,6 +78,10 @@ export function CompetenceDetail({ competences, realisations, isLoading }: Compe
 
   return (
     <div className="min-h-screen pt-24 pb-16" data-testid="page-competence-detail">
+      <SEO 
+        title={competence.name}
+        description={`${competence.name} - ${competence.levelLabel}. ${competence.definition.slice(0, 150)}...`}
+      />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <Link href="/competences">
