@@ -88,37 +88,45 @@ export function Home({ data, isLoading }: HomeProps) {
       <section className="py-16 bg-card/30">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Card className="p-6 text-center hover-elevate transition-all">
-              <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <Code className="h-6 w-6 text-primary" />
-              </div>
-              <div className="text-3xl font-bold text-foreground mb-1">{technicalCount}</div>
-              <div className="text-sm text-muted-foreground">Compétences techniques</div>
-            </Card>
+            <Link href="/competences?tab=technical">
+              <Card className="p-6 text-center hover-elevate transition-all cursor-pointer" data-testid="stat-card-technical">
+                <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Code className="h-6 w-6 text-primary" />
+                </div>
+                <div className="text-3xl font-bold text-foreground mb-1">{technicalCount}</div>
+                <div className="text-sm text-muted-foreground">Compétences techniques</div>
+              </Card>
+            </Link>
 
-            <Card className="p-6 text-center hover-elevate transition-all">
-              <div className="w-12 h-12 bg-chart-2/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <Users className="h-6 w-6 text-chart-2" />
-              </div>
-              <div className="text-3xl font-bold text-foreground mb-1">{humanCount}</div>
-              <div className="text-sm text-muted-foreground">Compétences humaines</div>
-            </Card>
+            <Link href="/competences?tab=human">
+              <Card className="p-6 text-center hover-elevate transition-all cursor-pointer" data-testid="stat-card-human">
+                <div className="w-12 h-12 bg-chart-2/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <Users className="h-6 w-6 text-chart-2" />
+                </div>
+                <div className="text-3xl font-bold text-foreground mb-1">{humanCount}</div>
+                <div className="text-sm text-muted-foreground">Compétences humaines</div>
+              </Card>
+            </Link>
 
-            <Card className="p-6 text-center hover-elevate transition-all">
-              <div className="w-12 h-12 bg-chart-3/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <FolderOpen className="h-6 w-6 text-chart-3" />
-              </div>
-              <div className="text-3xl font-bold text-foreground mb-1">{realisations.length}</div>
-              <div className="text-sm text-muted-foreground">Réalisations</div>
-            </Card>
+            <Link href="/realisations">
+              <Card className="p-6 text-center hover-elevate transition-all cursor-pointer" data-testid="stat-card-realisations">
+                <div className="w-12 h-12 bg-chart-3/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <FolderOpen className="h-6 w-6 text-chart-3" />
+                </div>
+                <div className="text-3xl font-bold text-foreground mb-1">{realisations.length}</div>
+                <div className="text-sm text-muted-foreground">Réalisations</div>
+              </Card>
+            </Link>
 
-            <Card className="p-6 text-center hover-elevate transition-all">
-              <div className="w-12 h-12 bg-chart-4/10 rounded-lg flex items-center justify-center mx-auto mb-4">
-                <MapPin className="h-6 w-6 text-chart-4" />
-              </div>
-              <div className="text-3xl font-bold text-foreground mb-1">{experiences.length}</div>
-              <div className="text-sm text-muted-foreground">Expériences</div>
-            </Card>
+            <Link href="/parcours">
+              <Card className="p-6 text-center hover-elevate transition-all cursor-pointer" data-testid="stat-card-experiences">
+                <div className="w-12 h-12 bg-chart-4/10 rounded-lg flex items-center justify-center mx-auto mb-4">
+                  <MapPin className="h-6 w-6 text-chart-4" />
+                </div>
+                <div className="text-3xl font-bold text-foreground mb-1">{experiences.length}</div>
+                <div className="text-sm text-muted-foreground">Expériences</div>
+              </Card>
+            </Link>
           </div>
         </div>
       </section>

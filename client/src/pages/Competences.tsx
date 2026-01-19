@@ -1,4 +1,5 @@
-import { Link } from "wouter";
+import { useState, useEffect } from "react";
+import { Link, useSearch } from "wouter";
 import { ArrowRight, Code, Users } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -14,6 +15,17 @@ interface CompetencesProps {
 }
 
 export function Competences({ competences, isLoading }: CompetencesProps) {
+  const searchString = useSearch();
+  const params = new URLSearchParams(searchString);
+  const tabParam = params.get("tab");
+  const initialTab = tabParam === "technical" || tabParam === "human" ? tabParam : "all";
+  const [activeTab, setActiveTab] = useState(initialTab);
+  
+  useEffect(() => {
+    const newTab = tabParam === "technical" || tabParam === "human" ? tabParam : "all";
+    setActiveTab(newTab);
+  }, [tabParam]);
+  
   if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center pt-16">
@@ -92,7 +104,7 @@ export function Competences({ competences, isLoading }: CompetencesProps) {
           <CompetenceRadar competences={competences} />
         </Card>
 
-        <Tabs defaultValue="all" className="w-full">
+        <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
           <div className="flex justify-center mb-8">
             <TabsList>
               <TabsTrigger value="all" data-testid="tab-all">
