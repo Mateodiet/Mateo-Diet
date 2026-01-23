@@ -1,0 +1,38 @@
+Tenex-Time
+Solution SaaS de gestion intelligente des rendez-vous, déployée auprès de clients majeurs (secteur public, grands groupes privés, institutions).
+Présentation
+Tenex-Time est une solution SaaS de gestion intelligente des rendez-vous, commercialisée par TENEXA dans le cadre d'un partenariat avec l'éditeur Agendize. Elle permet aux organisations d'automatiser la prise de rendez-vous, de proposer des créneaux adaptés aux disponibilités des équipes et d'améliorer l'expérience des utilisateurs finaux, générant un gain de temps significatif tant pour les techniciens que pour les clients finaux.
+Le rôle au sein de la cellule innovation Tenex-Lab consiste à assurer l'ensemble du cycle avant-vente, production et déploiement : identifier les besoins clients, configurer chaque tenant sur-mesure, accompagner les organisations dans l'appropriation de la solution, tout en assurant la maintenance et les évolutions continues pour la base de clients existante.
+Objectifs, Contexte et Enjeux
+Les organisations font face à des problématiques récurrentes : tâches administratives chronophages, oublis et absences, manque de visibilité sur les plannings, difficulté à s'intégrer aux outils existants. Ces inefficacités impactent directement la productivité des équipes et la satisfaction des utilisateurs finaux.
+L'enjeu principal était de proposer une solution capable de s'adapter à des contextes métiers et cultures d'entreprise très différents : agences de développement (AFD), géants de la télévision, collectivités territoriales (Métropole de Perpignan), grandes écoles (HEC), assurances (Generali), opérateurs télécoms et fibre (Axione), institutions de santé publique (Santé Publique France), groupes immobiliers (Unibail Rodamco Westfield). Chaque secteur possède ses propres codes, contraintes réglementaires et processus internes nécessitant une adaptation fine de la solution.
+Le défi résidait dans la capacité à traduire des besoins clients parfois flous en configurations concrètes et fonctionnelles, tout en s'intégrant aux écosystèmes IT existants (Google Calendar, Outlook, plateformes ITSM).
+Les Étapes – Ce que j'ai fait
+Phase avant-vente
+La première phase de chaque déploiement consiste à recueillir et analyser les besoins du client. Des échanges sont menés avec les différentes parties prenantes pour comprendre leurs processus actuels, leurs contraintes métiers et leurs attentes spécifiques. Cette phase d'écoute active permet d'identifier les gains de productivité potentiels et d'ajuster le discours selon le niveau technique des interlocuteurs.
+Phase de production
+La configuration du tenant s'effectue ensuite de manière itérative : création des parcours utilisateurs personnalisés, paramétrage des formulaires dynamiques, définition des règles d'attribution des rendez-vous, gestion des droits utilisateurs et mise en place des rappels automatiques (SMS/email). Chaque configuration est testée et validée avec le client avant déploiement.
+Phase de déploiement
+L'intégration aux outils existants constitue une étape clé : configuration des connexions via API avec les calendriers professionnels, les plateformes ITSM ou d'autres systèmes tiers. Un accompagnement personnalisé est assuré pour faciliter l'adoption par les équipes et garantir l'appropriation de la solution.
+Maintenance et évolutions continues
+En parallèle de l'acquisition de nouveaux clients, la solution nécessite une maintenance active et des évolutions régulières pour répondre aux besoins émergents de la base existante. Cette double activité – création pour de nouveaux déploiements et maintien opérationnel pour les clients en production – demande une organisation rigoureuse et une priorisation constante des développements.
+Les Acteurs – Interactions
+Une collaboration étroite est maintenue avec le Directeur avant-vente et innovations, qui apporte guidance méthodologique et orientations stratégiques sur les déploiements.
+Des contacts directs sont établis avec des clients aux profils très diversifiés : acteurs publics (agences de développement, institutions de santé publique, collectivités territoriales), entreprises privées (médias, assurance, immobilier), opérateurs télécoms, institutions académiques. Chaque secteur impose de s'adapter à sa culture d'entreprise, son vocabulaire métier et ses contraintes organisationnelles spécifiques.
+Les Résultats
+Tenex-Time a été déployée auprès de plus de 10 clients majeurs dans des secteurs variés, servant aujourd'hui environ 6 000 utilisateurs mensuels actifs. La solution réduit significativement les tâches administratives répétitives et optimise la répartition des rendez-vous selon la charge réelle des équipes.
+Gains mesurables :
+
+40% de réduction du temps consacré à la planification manuelle
+30% de diminution des absences et oublis de rendez-vous grâce aux rappels automatiques
+Amélioration de 25% de la satisfaction utilisateur grâce à la visibilité en temps réel
+Gain de productivité pour les techniciens et les équipes support via l'automatisation
+
+Ce projet a permis de développer une expertise complète sur le cycle de vie d'une solution SaaS côté client : de l'analyse du besoin à l'accompagnement post-production, en passant par la maintenance évolutive. Les compétences renforcées incluent l'écoute active, la pédagogie, la rigueur dans la formalisation des besoins et l'adaptation aux différentes cultures d'entreprise.
+Les Lendemains du Projet
+Aujourd'hui, Tenex-Time est une solution opérationnelle déployée chez plusieurs clients, avec un rôle qui évolue vers un accompagnement de plus en plus autonome des nouveaux déploiements et une responsabilité accrue sur la roadmap produit.
+À moyen terme, la montée en puissance de la solution pourrait ouvrir des perspectives de commercialisation élargie, avec une approche modulaire adaptée à chaque secteur d'activité et un positionnement renforcé sur les gains de productivité mesurables.
+Mon Regard Critique
+Ce projet a révélé l'importance cruciale de la phase d'analyse du besoin. Un client exprime rarement son besoin de manière structurée : il est essentiel de poser les bonnes questions, de reformuler, de proposer des solutions concrètes et d'ajuster le discours selon les interlocuteurs (du directeur IT au responsable métier).
+L'adaptation aux différentes cultures d'entreprise représente un défi majeur mais enrichissant : les codes, le rythme de décision et les priorités varient considérablement d'un secteur public à un grand groupe privé. Cette capacité d'ajustement est devenue un atout central.
+Avec du recul, la mesure de l'importance de l'accompagnement est claire : la réussite d'un déploiement ne repose pas uniquement sur la qualité technique de l'outil, mais sur sa capacité à servir réellement les besoins métiers et sur l'appropriation par les utilisateurs. Une solution, aussi performante soit-elle, ne génère de valeur que si elle s'intègre naturellement dans les processus existants et apporte des gains tangibles aux équipes comme aux clients finaux.
