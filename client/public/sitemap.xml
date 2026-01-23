@@ -1,127 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>/</loc>
+    <loc>https://mateo-diet.replit.app/</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>/presentation</loc>
+    <loc>https://mateo-diet.replit.app/presentation</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/competences</loc>
+    <loc>https://mateo-diet.replit.app/competences</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/competences/javascript</loc>
+    <loc>https://mateo-diet.replit.app/competences/javascript</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/react</loc>
+    <loc>https://mateo-diet.replit.app/competences/react</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/nodejs</loc>
+    <loc>https://mateo-diet.replit.app/competences/nodejs</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/integration-api</loc>
+    <loc>https://mateo-diet.replit.app/competences/integration-api</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/docker-devops</loc>
+    <loc>https://mateo-diet.replit.app/competences/docker-devops</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/gestion-projet</loc>
+    <loc>https://mateo-diet.replit.app/competences/gestion-projet</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/relation-client</loc>
+    <loc>https://mateo-diet.replit.app/competences/relation-client</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/analyse-besoin</loc>
+    <loc>https://mateo-diet.replit.app/competences/analyse-besoin</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/autonomie</loc>
+    <loc>https://mateo-diet.replit.app/competences/autonomie</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/competences/veille-innovation</loc>
+    <loc>https://mateo-diet.replit.app/competences/veille-innovation</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>/realisations</loc>
+    <loc>https://mateo-diet.replit.app/realisations</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>/realisations/tenex-time</loc>
+    <loc>https://mateo-diet.replit.app/realisations/tenex-time</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/realisations/tenex-place</loc>
+    <loc>https://mateo-diet.replit.app/realisations/tenex-place</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/realisations/tenex-existe</loc>
+    <loc>https://mateo-diet.replit.app/realisations/tenex-existe</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/realisations/tenex-workforce</loc>
+    <loc>https://mateo-diet.replit.app/realisations/tenex-workforce</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/realisations/tenex-eyes</loc>
+    <loc>https://mateo-diet.replit.app/realisations/tenex-eyes</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/parcours</loc>
+    <loc>https://mateo-diet.replit.app/parcours</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>/contact</loc>
+    <loc>https://mateo-diet.replit.app/contact</loc>
     <lastmod>2026-01-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
