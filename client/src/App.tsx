@@ -1,6 +1,6 @@
 import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
-import { QueryClientProvider, useQuery } from "@tanstack/react-query";
+import { QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -16,54 +16,53 @@ import { RealisationDetail } from "@/pages/RealisationDetail";
 import { Parcours } from "@/pages/Parcours";
 import { Contact } from "@/pages/Contact";
 import NotFound from "@/pages/not-found";
-import type { PortfolioData } from "@shared/schema";
+import { portfolioData } from "@/data/portfolioData";
 
 function Router() {
-  const { data, isLoading } = useQuery<PortfolioData>({
-    queryKey: ["/api/portfolio"],
-  });
+  const data = portfolioData;
+  const isLoading = false;
 
   return (
     <>
-      <Navigation profile={data?.profile || null} />
+      <Navigation profile={data.profile} />
       <main className="min-h-screen">
         <Switch>
           <Route path="/">
-            <Home data={data || null} isLoading={isLoading} />
+            <Home data={data} isLoading={isLoading} />
           </Route>
           <Route path="/presentation">
-            <Presentation data={data || null} isLoading={isLoading} />
+            <Presentation data={data} isLoading={isLoading} />
           </Route>
           <Route path="/competences">
-            <Competences competences={data?.competences || []} isLoading={isLoading} />
+            <Competences competences={data.competences} isLoading={isLoading} />
           </Route>
           <Route path="/competences/:id">
             <CompetenceDetail
-              competences={data?.competences || []}
-              realisations={data?.realisations || []}
+              competences={data.competences}
+              realisations={data.realisations}
               isLoading={isLoading}
             />
           </Route>
           <Route path="/realisations">
-            <Realisations realisations={data?.realisations || []} isLoading={isLoading} />
+            <Realisations realisations={data.realisations} isLoading={isLoading} />
           </Route>
           <Route path="/realisations/:id">
             <RealisationDetail
-              realisations={data?.realisations || []}
-              competences={data?.competences || []}
+              realisations={data.realisations}
+              competences={data.competences}
               isLoading={isLoading}
             />
           </Route>
           <Route path="/parcours">
-            <Parcours experiences={data?.experiences || []} isLoading={isLoading} />
+            <Parcours experiences={data.experiences} isLoading={isLoading} />
           </Route>
           <Route path="/contact">
-            <Contact profile={data?.profile || null} isLoading={isLoading} />
+            <Contact profile={data.profile} isLoading={isLoading} />
           </Route>
           <Route component={NotFound} />
         </Switch>
       </main>
-      <Footer profile={data?.profile || null} />
+      <Footer profile={data.profile} />
     </>
   );
 }
