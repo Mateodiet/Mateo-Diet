@@ -50,14 +50,8 @@ export function Navigation({ profile }: NavigationProps) {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-4">
           <Link href="/" data-testid="link-home-logo">
-            <div className="flex items-center gap-3 hover-elevate rounded-md p-1 -m-1">
-              <Avatar className="h-9 w-9 border-2 border-primary/20">
-                <AvatarImage src="/photo-mateo.png" alt={profile?.firstName} />
-                <AvatarFallback className="bg-primary text-primary-foreground text-sm font-semibold">
-                  M
-                </AvatarFallback>
-              </Avatar>
-              <span className="font-semibold text-foreground hidden sm:block">
+            <div className="flex items-center hover-elevate rounded-md p-1 -m-1">
+              <span className="font-semibold text-foreground">
                 {profile?.firstName} {profile?.lastName}
               </span>
             </div>

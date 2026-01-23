@@ -42,12 +42,13 @@ export function Home({ data, isLoading }: HomeProps) {
         
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex justify-center mb-8">
-            <Avatar className="h-32 w-32 border-4 border-primary/20 shadow-xl">
-              <AvatarImage src="/photo-mateo.png" alt={profile?.firstName} />
-              <AvatarFallback className="bg-primary text-primary-foreground text-3xl font-bold">
-                M
-              </AvatarFallback>
-            </Avatar>
+            <div className="relative w-48 h-48 rounded-full overflow-hidden border-4 border-primary/20 shadow-xl group cursor-pointer">
+              <img 
+                src="/photo-mateo.png" 
+                alt={profile?.firstName}
+                className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-110"
+              />
+            </div>
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-4">
