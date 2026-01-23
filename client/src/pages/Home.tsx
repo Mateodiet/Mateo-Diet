@@ -43,9 +43,9 @@ export function Home({ data, isLoading }: HomeProps) {
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="flex justify-center mb-8">
             <Avatar className="h-32 w-32 border-4 border-primary/20 shadow-xl">
-              <AvatarImage src={profile?.photo} alt={profile?.firstName} />
+              <AvatarImage src="/photo-mateo.png" alt={profile?.firstName} />
               <AvatarFallback className="bg-primary text-primary-foreground text-3xl font-bold">
-                {profile?.firstName?.[0]}{profile?.lastName?.[0]}
+                M
               </AvatarFallback>
             </Avatar>
           </div>

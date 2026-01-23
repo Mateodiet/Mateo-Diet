@@ -52,9 +52,9 @@ export function Navigation({ profile }: NavigationProps) {
           <Link href="/" data-testid="link-home-logo">
             <div className="flex items-center gap-3 hover-elevate rounded-md p-1 -m-1">
               <Avatar className="h-9 w-9 border-2 border-primary/20">
-                <AvatarImage src={profile?.photo} alt={profile?.firstName} />
+                <AvatarImage src="/photo-mateo.png" alt={profile?.firstName} />
                 <AvatarFallback className="bg-primary text-primary-foreground text-sm font-semibold">
-                  {profile?.firstName?.[0]}{profile?.lastName?.[0]}
+                  M
                 </AvatarFallback>
               </Avatar>
               <span className="font-semibold text-foreground hidden sm:block">
